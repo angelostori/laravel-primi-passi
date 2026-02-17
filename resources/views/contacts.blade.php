@@ -1,14 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
+@extends('layout.defaultLayout')
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contacts</title>
-</head>
-
-<body>
-    <h1>Contacts page</h1>
-</body>
-
-</html>
+@section('content')
+<h1>Contacts page</h1>
+@endsection

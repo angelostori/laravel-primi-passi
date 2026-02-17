@@ -1,3 +1,4 @@
+@extends('layout.defaultLayout')
 <!DOCTYPE html>
 <html lang="en">
 
@@ -8,7 +9,9 @@
 </head>
 
 <body>
+    @section('content')
     <h1>Hello {{ $name }}</h1>
+    @endsection
 </body>
 
 </html>
